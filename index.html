@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daivik Dental Clinic | Ahmedabad</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black: #111110;
+  --gold: #c8a96e;
+  --white: #ffffff;
+  --cream: #f7f5f0;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:'Poppins',sans-serif;
+  color:var(--black);
+  background:var(--cream);
+}
+
+nav {
+  background:#111;
+  color:white;
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.logo {
+  font-family:'Playfair Display',serif;
+  font-size:25px;
+  color:var(--gold);
+}
+
+.logo small {
+  display:block;
+  font-family:'Poppins';
+  font-size:9px;
+  letter-spacing:3px;
+  color:white;
+}
+
+nav a {
+  color:white;
+  text-decoration:none;
+  margin-left:22px;
+  font-size:12px;
+}
+
+nav a:hover { color:var(--gold); }
+
+.btn {
+  display:inline-block;
+  padding:13px 25px;
+  background:var(--gold);
+  color:#111;
+  text-decoration:none;
+  font-size:12px;
+  letter-spacing:1px;
+  border:1px solid var(--gold);
+  transition:.3s;
+}
+
+.btn:hover {
+  background:transparent;
+  color:var(--gold);
+}
+
+.hero {
+  min-height:650px;
+  background:
+  linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.3)),
+  url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1800&q=85') center/cover;
+  display:flex;
+  align-items:center;
+  padding:80px 10%;
+  color:white;
+}
+
+.hero-content { max-width:650px; }
+
+.eyebrow {
+  color:var(--gold);
+  letter-spacing:4px;
+  font-size:12px;
+  margin-bottom:25px;
+}
+
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:65px;
+  line-height:1.15;
+  margin-bottom:25px;
+}
+
+.hero h1 span { color:var(--gold); }
+
+.hero p {
+  color:#ddd;
+  line-height:1.9;
+  margin-bottom:35px;
+  max-width:520px;
+}
+
+.animate {
+  opacity:0;
+  transform:translateY(24px);
+  animation:loadIn .6s ease-out forwards;
+}
+
+.animate:nth-child(1) { animation-delay:0s; }
+.animate:nth-child(2) { animation-delay:.15s; }
+.animate:nth-child(3) { animation-delay:.30s; }
+
+@keyframes loadIn {
+  to { opacity:1; transform:translateY(0); }
+}
+
+section { padding:85px 8%; }
+
+.section-title {
+  text-align:center;
+  margin-bottom:45px;
+}
+
+.section-title small {
+  color:#a8874e;
+  letter-spacing:3px;
+}
+
+.section-title h2 {
+  font-family:'Playfair Display',serif;
+  font-size:42px;
+  margin-top:12px;
+}
+
+.intro {
+  text-align:center;
+  max-width:850px;
+  margin:auto;
+  line-height:2;
+  color:#555;
+}
+
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+  margin-top:45px;
+}
+
+.gallery img {
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  transition:.4s;
+}
+
+.gallery img:hover { transform:translateY(-8px); }
+
+.services { background:#111; color:white; }
+
+.service-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.service-card {
+  border:1px solid #51432d;
+  padding:30px 25px;
+  transition:.3s;
+}
+
+.service-card:hover {
+  background:#26231e;
+  border-color:var(--gold);
+  transform:translateY(-5px);
+}
+
+.service-card .number {
+  color:var(--gold);
+  font-size:13px;
+  letter-spacing:3px;
+}
+
+.service-card h3 {
+  font-family:'Playfair Display',serif;
+  font-size:23px;
+  margin:18px 0;
+  color:var(--gold);
+}
+
+.service-card p {
+  font-size:13px;
+  line-height:1.9;
+  color:#ccc;
+}
+
+.doctor {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:50px;
+}
+
+.doctor img {
+  width:100%;
+  height:450px;
+  object-fit:cover;
+}
+
+.doctor h2 {
+  font-family:'Playfair Display',serif;
+  font-size:43px;
+  margin:15px 0;
+}
+
+.doctor p { line-height:2; color:#555; }
+
+.reviews { background:#f0ede6; }
+
+.review-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.review {
+  background:white;
+  padding:30px;
+  box-shadow:0 5px 20px #00000008;
+}
+
+.stars { color:#bd9650; letter-spacing:3px; }
+
+.review p {
+  margin:20px 0;
+  font-size:13px;
+  line-height:1.9;
+  color:#555;
+}
+
+.review h4 { font-size:14px; }
+
+.contact {
+  background:#111;
+  color:white;
+}
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+}
+
+.contact h2 {
+  font-family:'Playfair Display',serif;
+  font-size:40px;
+  margin-bottom:25px;
+}
+
+.contact p {
+  color:#ccc;
+  line-height:2.1;
+  font-size:14px;
+}
+
+.contact a { color:var(--gold); }
+
+.map iframe {
+  width:100%;
+  height:350px;
+  border:0;
+}
+
+footer {
+  background:#090909;
+  text-align:center;
+  padding:30px;
+  color:#aaa;
+  font-size:12px;
+}
+
+footer span { color:var(--gold); }
+
+@media(max-width:800px) {
+  nav { flex-wrap:wrap; gap:15px; }
+  nav div:last-child { width:100%; }
+  nav a { margin:0 10px 0 0; }
+  .hero { min-height:570px; padding:60px 7%; }
+  .hero h1 { font-size:43px; }
+  .gallery { grid-template-columns:repeat(2,1fr); }
+  .service-grid,.review-grid { grid-template-columns:1fr; }
+  .doctor,.contact-grid { grid-template-columns:1fr; }
+  .section-title h2 { font-size:33px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation:none !important;
+    transition:none !important;
+    scroll-behavior:auto !important;
+    opacity:1 !important;
+    transform:none !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">
+    DAI VIK
+    <small>DENTAL CLINIC & IMPLANT CENTER</small>
+  </div>
+  <div>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#services">SERVICES</a>
+    <a href="#reviews">REVIEWS</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow animate">EXCELLENCE IN DENTAL CARE</div>
+    <h1 class="animate">
+      Your Smile,<br>
+      Our <span>Passion.</span>
+    </h1>
+    <p class="animate">
+      Experience premium dental care with advanced technology,
+      expert treatment and a gentle approach.
+      Your perfect smile begins here.
+    </p>
+    <a class="btn" href="tel:+918849564889">BOOK APPOINTMENT</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="section-title">
+    <small>WELCOME TO DAI VIK</small>
+    <h2>Luxury Meets Dental Excellence</h2>
+  </div>
+
+  <p class="intro">
+    Daivik Dental Clinic & Implant Center in C.T.M., Ahmedabad
+    is dedicated to providing high-quality dental care.
+    Led by Dr. Bhaumik Joshi (MDS), we combine modern
+    dental technology with personalized patient care.
+  </p>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600" alt="Modern dental clinic">
+    <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600" alt="Dental treatment">
+    <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=600" alt="Dental care">
+    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600" alt="Dental clinic interior">
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="section-title">
+    <small>WHAT WE OFFER</small>
+    <h2>Our Premium Services</h2>
+  </div>
+
+  <div class="service-grid">
+    <div class="service-card">
+      <span class="number">01</span>
+      <h3>Dental Implants</h3>
+      <p>Modern implant solutions and full-mouth rehabilitation.</p>
+    </div>
+    <div class="service-card">
+      <span class="number">02</span>
+      <h3>Root Canal Treatment</h3>
+      <p>Advanced RCT procedures focused on comfortable treatment.</p>
+    </div>
+    <div class="service-card">
+      <span class="number">03</span>
+      <h3>Teeth Whitening</h3>
+      <p>Cosmetic treatments to enhance your natural smile.</p>
+    </div>
+    <div class="service-card">
+      <span class="number">04</span>
+      <h3>Braces & Aligners</h3>
+      <p>Orthodontic solutions for improved tooth alignment.</p>
+    </div>
+    <div class="service-card">
+      <span class="number">05</span>
+      <h3>Crowns & Bridges</h3>
+      <p>Restorative dental care to improve function and appearance.</p>
+    </div>
+    <div class="service-card">
+      <span class="number">06</span>
+      <h3>Children's Dentistry</h3>
+      <p>Gentle dental care for children's oral health.</p>
+    </div>
+  </div>
+</section>
+
+<section id="doctor">
+  <div class="doctor">
+    <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=900" alt="Dental professional">
+    <div>
+      <small style="color:#a8874e;letter-spacing:3px">MEET OUR DENTIST</small>
+      <h2>Dr. Bhaumik Joshi</h2>
+      <h4>MDS | Dental Surgeon</h4>
+      <br>
+      <p>
+        Dedicated to patient-focused dental care,
+        Dr. Bhaumik Joshi combines clinical expertise
+        with modern treatment approaches to help
+        patients achieve healthy and confident smiles.
+      </p>
+      <br>
+      <a class="btn" href="tel:+918849564889">CONSULT NOW</a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="section-title">
+    <small>PATIENT EXPERIENCES</small>
+    <h2>What Our Patients Say</h2>
+  </div>
+
+  <div style="text-align:center;margin-bottom:35px">
+    <h2 style="font-size:35px">5.0 / 5.0</h2>
+    <div class="stars">★★★★★</div>
+    <p>Reported Google rating · 147 reviews</p>
+  </div>
+
+  <div class="review-grid">
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>"A welcoming clinic with professional dental care and a comfortable environment."</p>
+      <h4>Patient Review</h4>
+    </div>
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>"The clinic experience was pleasant. The staff was helpful and explained the treatment."</p>
+      <h4>Patient Review</h4>
+    </div>
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>"Clean clinic and a professional approach to dental treatment."</p>
+      <h4>Patient Review</h4>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-title">
+    <small>VISIT OUR CLINIC</small>
+    <h2>Let's Create Your Perfect Smile</h2>
+  </div>
+
+  <div class="contact-grid">
+    <div>
+      <h2>Contact Details</h2>
+      <p>
+        <b>Address:</b><br>
+        RAJSHREE HEIGHTS, FF1, Opp. Aastha 99,
+        Behind Bharvi Tower, C.T.M., Ahmedabad,
+        Gujarat 380026
+        <br><br>
+        <b>Phone:</b><br>
+        <a href="tel:+918849564889">088495 64889</a>
+        <br><br>
+        <b>Monday – Saturday:</b><br>
+        9:00 AM – 9:00 PM
+        <br><br>
+        <b>Sunday:</b><br>
+        10:00 AM – 1:00 PM
+        <br><br>
+        <a class="btn" href="tel:+918849564889">CALL TO BOOK</a>
+      </p>
+    </div>
+
+    <div class="map">
+      <iframe
+        src="https://www.google.com/maps?q=Daivik%20Dental%20Clinic%20CTM%20Ahmedabad&output=embed"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 <span>Daivik Dental Clinic & Implant Center</span>.
+  All Rights Reserved.
+  <br><br>
+  C.T.M., Ahmedabad, Gujarat
+</footer>
+
+</body>
+</html>
